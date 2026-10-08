@@ -247,7 +247,7 @@ android {
 
     defaultConfig {
         applicationId = "com.geode.launcher"
-        minSdk = 23
+        minSdk = 36
         targetSdk = 36
         versionCode = 30
         versionName = "1.8.0"
